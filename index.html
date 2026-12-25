@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1c2a">
+  <meta name="description" content="Қазақстан тарихы кураторы Манат Нұрсаяға арналған жаңа жылдық құттықтау.">
+  <title>Жаңа жылыңызбен, Манат Нұрсая!</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <audio id="greetingAudio" autoplay preload="auto" aria-hidden="true" tabindex="-1">
+    <source src="greeting-audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Басты бет">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Жылы тілек</span>
+      </a>
+      <span class="year-pill"><span class="year-dot"></span> Жаңа жыл · 2027</span>
+    </header>
+
+    <main id="home" class="greeting-card">
+      <div class="garland" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="card-topline"><span class="tiny-star">✦</span> ЕҢ ІЗГІ ТІЛЕКПЕН <span class="tiny-star">✦</span></div>
+
+      <div class="snowflake-emblem" aria-hidden="true">
+        <span class="emblem-ring"></span>
+        <span class="emblem-snow">❄</span>
+        <span class="emblem-spark">✧</span>
+      </div>
+
+      <p class="greeting-label">Құрметті кураторымыз</p>
+      <h1>Жаңа жылыңызбен,<br><span>Манат Нұрсая!</span></h1>
+      <p class="lead">Қазақстан тарихы кураторымызға шын жүректен арналған құттықтау.</p>
+
+      <figure class="portrait-frame">
+        <img src="manat-portrait.png" alt="Манат Нұрсая, Қазақстан тарихы кураторы">
+      </figure>
+
+      <div class="divider" aria-hidden="true"><span></span><b>✧</b><span></span></div>
+
+      <p class="message">
+        Сізді Жаңа 2027 жылмен шын жүректен құттықтаймын! Қазақстан тарихынан бағыт-бағдар беріп,
+        өткеннің тағылымын түсінікті етіп жеткізгеніңіз үшін рақмет. Сабырлы
+        түсіндіруіңіз, қолдауыңыз бен әр оқушыға бөлетін ықыласыңыз бізге сенім мен шабыт береді.
+      </p>
+
+      <div class="subject-note">
+        <span class="subject-symbol" aria-hidden="true">⌛</span>
+        <p>Қазақстан тарихының әр кезеңіндей, жаңа жылыңыз тағылымды сәттер мен қуанышқа толы болсын!</p>
+        <span class="subject-sparkle" aria-hidden="true">✦</span>
+      </div>
+
+      <div class="wishes" aria-label="Жаңа жылдық тілектер">
+        <div class="wish-item"><span class="wish-icon" aria-hidden="true">♡</span><span>Мықты денсаулық</span></div>
+        <div class="wish-item"><span class="wish-icon" aria-hidden="true">✧</span><span>Шабыт пен қуаныш</span></div>
+        <div class="wish-item"><span class="wish-icon" aria-hidden="true">★</span><span>Шәкірттер жетістігі</span></div>
+      </div>
+
+      <button class="wish-button" id="wishButton" type="button" aria-expanded="false" aria-controls="extraWish">
+        <span>Букетті ашу</span><span class="button-gift" aria-hidden="true">🎁</span>
+      </button>
+
+      <div class="extra-wish" id="extraWish" hidden>
+        <figure class="bouquet-stage">
+          <div class="bouquet-entrance">
+            <img class="bouquet-image" src="rose-bouquet.png" alt="Манат Нұрсаяға арналған раушан гүлдерінен букет">
+          </div>
+        </figure>
+        <span class="extra-spark" aria-hidden="true">✨</span>
+        <p>Құрметті Манат Нұрсая, осы раушан гүлдері Сізге деген ыстық ықыласымыздың белгісі. Жаңа жыл қуаныш, шабыт пен шәкірттеріңіздің жарқын жетістіктерін әкелсін!</p>
+      </div>
+
+      <p class="signature">Ізгі тілекпен, шәкіртіңіз <span aria-hidden="true">💛</span></p>
+    </main>
+
+    <footer class="page-footer"><span>Жаңа жыл — жаңа үміт пен жаңа мүмкіндіктер</span><span class="footer-star" aria-hidden="true">✦</span></footer>
+  </div>
+</body>
+</html>
